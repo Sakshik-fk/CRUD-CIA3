@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #111827;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.app-shell {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.app-header {
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #000000;
+}
+
+.app-header p {
+  margin: 8px 0 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.form-header h2,
+.card h2 {
+  color: #000000;
+}
+
+.page-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+
+.registration-form {
+  display: grid;
+  gap: 12px;
+}
+
+.registration-form label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.registration-form input,
+.registration-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #000000;
+  font-size: 14px;
+}
+
+.button-primary {
+  display: inline-flex;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button-secondary {
+  display: inline-flex;
+  padding: 10px 16px;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button-danger {
+  display: inline-flex;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #dc2626;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button-small {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.button-primary:hover,
+.button-secondary:hover,
+.button-danger:hover {
+  opacity: 0.95;
+}
+
+.event-content {
+  display: grid;
+  gap: 16px;
+}
+
+.event-list table,
+.registration-summary table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.event-list th,
+.event-list td,
+.registration-summary th,
+.registration-summary td {
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.event-list th,
+.registration-summary th {
+  background: #f8fafc;
+  text-align: left;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.details-card {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.details-list p {
+  margin: 10px 0;
+  color: #334155;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.form-description {
+  margin: 6px 0 0;
+  color: #475569;
+}
+
+.notice {
+  margin-top: 12px;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 12px;
+  }
+
+  .app-header {
+    padding: 16px;
+  }
+
+  .event-list th,
+  .event-list td,
+  .registration-summary th,
+  .registration-summary td {
+    padding: 8px;
+  }
+}
